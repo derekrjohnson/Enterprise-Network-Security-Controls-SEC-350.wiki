@@ -21,3 +21,7 @@ Set interface description
 ```
 set interfaces ethernet eth0 description SEC350-WAN
 ```
+Setting network interfaces 
+```
+set interfaces ethernet ethX address IPADDRESS/MASK
+```
