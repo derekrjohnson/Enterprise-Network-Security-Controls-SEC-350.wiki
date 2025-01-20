@@ -6,6 +6,9 @@
 **Deliverable 2**
 ![{67C20F87-82EF-4BDA-AAA0-52DB0923EF2C}](https://github.com/user-attachments/assets/d3084e6f-9401-4fd2-b9a6-95aa9e7f86fe)
 
+**Deliverable 3**
+![{9C4F41AD-2004-4B48-B0DB-0C50640C8A02}](https://github.com/user-attachments/assets/b94cba78-46c2-44d8-9227-dab564332a6a)
+
 ## Vyos commands
 Enter config mode
 ```
