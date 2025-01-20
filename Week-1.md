@@ -29,3 +29,7 @@ Set a static route
 ```
 set protocols static route <from> next-hop <next hop>
 ```
+Set name server
+```
+set system name-server <dns server>
+```
