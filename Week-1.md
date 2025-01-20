@@ -17,3 +17,7 @@ Commit and save
 commit
 save
 ```
+Set interface description
+```
+set interfaces ethernet eth0 description SEC350-WAN
+```
