@@ -12,6 +12,9 @@
 **Deliverable 4**
 ![{2C794849-8FA9-410C-9A59-039386274292}](https://github.com/user-attachments/assets/76f347a6-40bd-4386-99ec-096e10ea36f1)
 
+**Deliverable 5**
+![{177B5F13-5286-469D-BCDF-6D3DE0CF1712}](https://github.com/user-attachments/assets/a75deb59-a8e4-4eb0-9a60-49e030643c11)
+
 ## Vyos commands
 Enter config mode
 ```
