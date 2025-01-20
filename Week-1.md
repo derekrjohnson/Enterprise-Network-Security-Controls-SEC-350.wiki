@@ -65,3 +65,20 @@ set service dns forwarding listen-address <address>
 set service dns forwarding allow-from <network>
 set service dns forwarding system
 ```
+### Syslog
+Configure udp and tcp over port 514
+<p>
+![{B7B16C96-0AB0-478D-9703-91061961B4E0}](https://github.com/user-attachments/assets/6b27e96f-5521-4ee3-9713-28346d4ae81f)
+</p>
+Using netstat to see what ports are listening
+```
+netstat -tupan | grep 514 
+```
+Sending log message
+```
+logger -t test
+```
+Log messages
+```
+sudo tail /var/log/messages
+```
