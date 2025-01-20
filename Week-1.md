@@ -22,6 +22,7 @@
 ![{0B13B850-A6BC-4E24-9FA8-03D3BBBBDBFD}](https://github.com/user-attachments/assets/0e665db0-5146-4888-863a-a29ccda03ddd)
 
 **Deliverable 8**
+
 ![{7C345D65-83FF-4D4D-A7BB-2BFED0FF4D45}](https://github.com/user-attachments/assets/550b3829-ab48-4dd4-bc00-ba1b882b846f)
 
 ## Vyos commands
@@ -67,9 +68,8 @@ set service dns forwarding system
 ```
 ### Syslog
 Configure udp and tcp over port 514
-<p>
+
 ![{B7B16C96-0AB0-478D-9703-91061961B4E0}](https://github.com/user-attachments/assets/6b27e96f-5521-4ee3-9713-28346d4ae81f)
-</p>
 
 Using netstat to see what ports are listening
 ```
