@@ -25,3 +25,7 @@ Setting network interfaces
 ```
 set interfaces ethernet ethX address IPADDRESS/MASK
 ```
+Set a static route
+```
+set protocols static route <from> next-hop <next hop>
+```
