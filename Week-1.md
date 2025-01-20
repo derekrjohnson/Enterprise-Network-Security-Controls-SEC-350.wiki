@@ -9,6 +9,9 @@
 **Deliverable 3**
 ![{9C4F41AD-2004-4B48-B0DB-0C50640C8A02}](https://github.com/user-attachments/assets/b94cba78-46c2-44d8-9227-dab564332a6a)
 
+**Deliverable 4**
+![{2C794849-8FA9-410C-9A59-039386274292}](https://github.com/user-attachments/assets/76f347a6-40bd-4386-99ec-096e10ea36f1)
+
 ## Vyos commands
 Enter config mode
 ```
@@ -45,4 +48,8 @@ set nat source rule 10 description "NAT FROM DMZ to WAN"
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 172.16.50.0/29
 set nat source rule 10 translation address masquerade
+
+set service dns forwarding listen-address <address>
+set service dns forwarding allow-from <network>
+set service dns forwarding system
 ```
