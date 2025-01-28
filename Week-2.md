@@ -7,3 +7,5 @@
 ![{F75116E2-8D26-4DB1-BDE4-F7F581E18B3C}](https://github.com/user-attachments/assets/6a11e9e6-f62c-445b-a178-dd20931d9902)
 ### Deliverable 4
 Timestamps for syslog are configured in /etc/rsyslog.conf. Usually there is a line that tells syslog to use the default timestamp format and this needs to be commented it out for the service to use high precision time stamps that also include the year. logger -t test is a great way to show the updated timestamp as seen in two of the screenshots above. For the first screenshot I just showed the most recent log with the new updated timestamp.
+
+# Lab 2.2 - 
