@@ -8,4 +8,37 @@
 ### Deliverable 4
 Timestamps for syslog are configured in /etc/rsyslog.conf. Usually there is a line that tells syslog to use the default timestamp format and this needs to be commented it out for the service to use high precision time stamps that also include the year. logger -t test is a great way to show the updated timestamp as seen in two of the screenshots above. For the first screenshot I just showed the most recent log with the new updated timestamp.
 
-# Lab 2.2 - 
+# Lab 2.2 - Syslog Organization on Log01
+
+### Change VyOS Password
+```
+# set the password
+set system login user [username] authentication plaintext-password [password]
+```
+
+### Configure ssh key based auth
+```
+# create pair
+ssh-keygen
+
+# send the pub key to the server 
+ssh-copy-id [username]@[ip]
+```
+
+### Forward authentication events from rsyslog client to server
+```
+sudo nano /etc/rsyslog.d/sec350-client.conf
+
+# add these lines
+user.notice @17s.16.50.5
+authpriv.* @172.16.50.5
+```
+
+### Forwarding auth events from vyos
+```
+# VyOS Configuration
+configure
+set system syslog host 172.16.50.5 facility authpriv level info
+commit
+save
+```
