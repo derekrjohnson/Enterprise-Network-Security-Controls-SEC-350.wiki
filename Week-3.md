@@ -47,3 +47,17 @@ network:
 
 ### fw-mgmt configuration
 [fw-mgmt](https://github.com/derekrjohnson/Enterprise-Network-Security-Controls-SEC-350/blob/main/Week-3/fw-mgmt/fw-mgmt-config.txt)
+
+# Lab 3.2 - Wazuh
+**Server Installation**
+`curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i`
+
+**Agent Installation**
+`From the drop down navigate to Agents --> Deploy new agent --> Enter your system information and run the two commands it gives you.`
+
+**Agent file structure**
+![image](https://github.com/user-attachments/assets/14107734-4fcc-48f0-a3c1-045bde5141fa)
+![image](https://github.com/user-attachments/assets/ee7e388c-39e4-4f50-a629-8a4faa3e8929)
+![image](https://github.com/user-attachments/assets/b214ff88-4772-4b73-ad51-269955ff1e5e)
+![image](https://github.com/user-attachments/assets/315a1fe4-a944-4125-9d51-0e55dd532b10)
+
