@@ -16,4 +16,10 @@ New-LocalUser -Name "derek" -Password $Password
 
 # Add-LocalGroupMember
 Add-LocalGroupMember -Group "Administrators" -Member "derek"
+
+# Change hostname
+Rename-Computer -NewName "New-ComputerName" -Force
+
+# Restart system
+Restart-Computer -Force
 ```
