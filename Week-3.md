@@ -51,7 +51,7 @@ network:
 # Lab 3.2 - Wazuh
 
 user: admin
-password: w?.LZZnrwpPcli1c8.LagJPt0D.zR8Ic
+password: w?.LZZnrwpPcli1c8.LagJPtOD.zR8Ic
 **Server Installation**
 `curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i`
 
