@@ -49,6 +49,9 @@ network:
 [fw-mgmt](https://github.com/derekrjohnson/Enterprise-Network-Security-Controls-SEC-350/blob/main/Week-3/fw-mgmt/fw-mgmt-config.txt)
 
 # Lab 3.2 - Wazuh
+
+user: admin
+password: w?.LZZnrwpPcli1c8.LagJPt0D.zR8Ic
 **Server Installation**
 `curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i`
 
