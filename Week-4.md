@@ -1,6 +1,6 @@
 # Lab 4.1 - Network Firewalls 1
 
-
+![{8BB56EE8-4133-450C-9572-CE44C8BE00B2}](https://github.com/user-attachments/assets/ce263873-bc9e-4063-9d69-dc150a5fafe9)
 
 ### fw
 ```
