@@ -39,4 +39,4 @@ cat /home/derek/.ssh/id_rsa.pub | curl -F 'clbin=<-' https://clbin.com
 <p>
 This makes a new webpage on clbin with the contents of the public key so that you can curl it to your jump box.
 </p>
-**After a certain period of time your clbin webpage expires**
+After a certain period of time your clbin webpage expires
