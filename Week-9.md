@@ -22,5 +22,6 @@ set firewall name DMZ-to-WAN rule 99 action accept
 
 ### MGMT02 Firewall Config
 ```
-# 
+# This firewall rule allows 
+set firewall name LAN-to-MGMT rule 10 action accept
  
