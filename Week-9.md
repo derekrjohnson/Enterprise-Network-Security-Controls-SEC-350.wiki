@@ -6,7 +6,7 @@
 
 The VPN server will be deployed on jump. Our group has decided to use Wireguard for our VPN solution. 
 
-### Firewall Config
+### Edge02 Firewall Config
 ```
 # nat destination rule 30 used for WireGuard client to jump forwarding
 set nat destination rule 30 inbound-interface eth0
@@ -20,4 +20,7 @@ set nat destination rule 30 description "WG client to Jump forwarding"
 set firewall name DMZ-to-WAN rule 99 action accept
 ```
 
+### MGMT02 Firewall Config
+```
+# 
  
